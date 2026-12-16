@@ -2,6 +2,8 @@
 
 Frontend de **Mollet**, una billetera digital en soles. Consume la API REST de [Mollet](https://github.com/jhamile4/mollet) (Java 21 + Spring Boot).
 
+> 🌐 **Demo en vivo:** [molletweb.vercel.app](https://molletweb.vercel.app) (la API está en el plan gratuito de Render: la primera carga puede tardar ~1 minuto).
+
 **Stack:** React 19, TypeScript, Vite, Tailwind CSS 4 y React Router. Diseño hecho en Figma.
 
 ## Pantallas
